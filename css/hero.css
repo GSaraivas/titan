@@ -1,0 +1,559 @@
+/* Neon equipment hero — scoped so the rest of the TITAN identity stays intact. */
+.hero {
+    height: max(850px, 100svh);
+    max-height: 1180px;
+    background: #080808
+}
+
+.hero .container {
+    max-width: 1680px
+}
+
+.hero-photo img {
+    object-position: 65% 65%;
+    filter: grayscale(.8) brightness(.43);
+    opacity: .8
+}
+
+.hero-shade {
+    background: linear-gradient(90deg, #080808ee 0%, #080808b5 31%, #08080820 65%), linear-gradient(0deg, #08080895, transparent 35%, #08080850)
+}
+
+.hero-grid {
+    opacity: .15
+}
+
+.hero::after {
+    right: -8%;
+    top: 12%;
+    width: 70%;
+    height: 88%;
+    background: radial-gradient(ellipse at 65% 60%, #ff450025, transparent 65%)
+}
+
+.hero-content {
+    padding-top: clamp(182px, 20vh, 235px)
+}
+
+.hero-content>.eyebrow {
+    gap: 17px;
+    font-size: 9px;
+    letter-spacing: 2.4px;
+    margin-bottom: 28px;
+    flex-wrap: wrap
+}
+
+.hero-content>.eyebrow>span {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px
+}
+
+.hero-content>.eyebrow b {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--orange)
+}
+
+.hero h1 {
+    font-size: clamp(82px, 7.9vw, 145px);
+    line-height: .91;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: -.025em;
+    margin: 0 0 28px;
+    max-width: 850px
+}
+
+.hero h1>span {
+    white-space: nowrap
+}
+
+.hero h1>span+span {
+    margin-top: 3px
+}
+
+.hero-description {
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 445px;
+    color: #d2d2d2;
+    margin-bottom: 27px
+}
+
+.hero-actions {
+    gap: 28px
+}
+
+.hero-actions .button {
+    min-height: 59px;
+    padding: 20px 28px;
+    gap: 35px;
+    font-size: 12px
+}
+
+.hero-actions .text-link {
+    font-size: 11px;
+    gap: 25px
+}
+
+.hero-proof {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    margin-top: 44px
+}
+
+.hero-proof-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 22px;
+    border-right: 1px solid #ffffff30
+}
+
+.hero-proof-item:last-child {
+    border-right: 0;
+    padding-right: 0
+}
+
+.hero-proof-icon {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #ffffff40;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--orange);
+    flex-shrink: 0
+}
+
+.hero-proof-icon svg {
+    width: 17px;
+    height: 17px
+}
+
+.hero-proof-item p {
+    font-size: 7px;
+    letter-spacing: 1.2px;
+    line-height: 1.7;
+    color: #ddd;
+    margin: 0
+}
+
+
+
+
+.hero-bottom {
+    bottom: 34px;
+    max-width: none !important;
+    color: #ddd
+}
+
+.hero-bottom .scroll-hint {
+    font-size: 8px;
+    gap: 15px;
+    letter-spacing: 1.6px
+}
+
+.hero-bottom .scroll-hint>span {
+    height: 39px;
+    width: 30px
+}
+
+.hero-signature {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 8px;
+    letter-spacing: 1.6px;
+    color: #aaa
+}
+
+.hero-signature>i {
+    display: flex;
+    gap: 4px
+}
+
+.hero-signature b {
+    width: 36px;
+    height: 3px;
+    background: #ffffff75
+}
+
+.hero-signature b:first-child {
+    background: var(--orange)
+}
+
+
+
+
+
+
+@media(min-width:1600px) {
+    .hero-description {
+        font-size: 15px;
+        max-width: 480px
+    }
+
+    .hero-content {
+        padding-top: 23vh
+    }
+
+    .hero-proof-item p {
+        font-size: 8px
+    }
+
+    .hero-proof-icon {
+        width: 40px;
+        height: 40px
+    }
+}
+
+@media(max-width:1199px) {
+    .hero h1 {
+        font-size: 8.5vw
+    }
+
+    .hero-content {
+        padding-top: 200px
+    }
+
+    .hero-description {
+        max-width: 370px;
+        font-size: 13px
+    }
+
+    .hero-proof {
+        gap: 14px
+    }
+
+    .hero-proof-item {
+        gap: 8px;
+        padding-right: 14px
+    }
+
+    .hero-proof-item p {
+        font-size: 6px;
+        letter-spacing: .8px
+    }
+
+    .hero-actions {
+        gap: 18px
+    }
+
+    .hero-actions .button {
+        padding: 18px 20px;
+        gap: 20px;
+        font-size: 11px
+    }
+
+    .hero-actions .text-link {
+        font-size: 10px;
+        gap: 12px
+    }
+}
+
+@media(max-width:959px) {
+    .hero {
+        height: max(820px, 100svh)
+    }
+
+    .hero-content {
+        padding-top: 185px
+    }
+
+    .hero-content>.eyebrow {
+        font-size: 7px;
+        gap: 12px;
+        letter-spacing: 1.6px
+    }
+
+    .hero-content>.eyebrow>span {
+        gap: 8px
+    }
+
+    .hero h1 {
+        font-size: 10.2vw
+    }
+
+    .hero-description {
+        max-width: 340px
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px
+    }
+
+    .hero-proof {
+        gap: 10px;
+        max-width: 480px;
+        margin-top: 28px
+    }
+
+    .hero-proof-item {
+        padding-right: 10px
+    }
+
+    .hero-proof-icon {
+        width: 30px;
+        height: 30px
+    }
+
+    .hero-proof-icon svg {
+        width: 14px;
+        height: 14px
+    }
+
+    .hero-signature {
+        font-size: 7px;
+        gap: 12px
+    }
+
+    .hero-signature b {
+        width: 22px
+    }
+}
+
+@media(max-width:639px) {
+    .hero {
+        height: auto;
+        min-height: 100svh;
+        max-height: none
+    }
+
+    .hero-content {
+        padding-top: 146px;
+        padding-bottom: 375px
+    }
+
+    .hero-content>.eyebrow {
+        font-size: 6px;
+        gap: 11px;
+        letter-spacing: 1.2px;
+        flex-wrap: nowrap;
+        margin-bottom: 24px
+    }
+
+    .hero-content>.eyebrow>span {
+        gap: 6px
+    }
+
+    .hero-content>.eyebrow b {
+        width: 4px;
+        height: 4px
+    }
+
+    .hero h1 {
+        font-size: 18.3vw;
+        margin-bottom: 24px;
+        line-height: .94;
+        max-width: 100%
+    }
+
+    .hero h1>span:last-child {
+        font-size: inherit
+    }
+
+    .hero-description {
+        font-size: 12px;
+        max-width: 330px;
+        line-height: 1.8;
+        margin-bottom: 24px
+    }
+
+    .hero-actions {
+        gap: 12px
+    }
+
+    .hero-actions .button {
+        min-height: 54px;
+        font-size: 11px;
+        padding: 17px 22px;
+        gap: 26px
+    }
+
+    .hero-actions .text-link {
+        padding-block: 7px;
+        font-size: 10px
+    }
+
+    .hero-proof {
+        justify-content: space-between;
+        gap: 7px;
+        margin-top: 27px
+    }
+
+    .hero-proof-item {
+        flex: 1;
+        gap: 7px;
+        padding-right: 7px
+    }
+
+    .hero-proof-item p {
+        font-size: 5.5px;
+        letter-spacing: .45px
+    }
+
+    .hero-proof-icon {
+        width: 27px;
+        height: 27px
+    }
+
+    .hero-proof-icon svg {
+        width: 12px;
+        height: 12px
+    }
+
+    .hero-bottom {
+        bottom: 22px;
+        font-size: 6px
+    }
+
+    .hero-bottom .scroll-hint {
+        font-size: 6px;
+        letter-spacing: 1px;
+        gap: 9px
+    }
+
+    .hero-signature {
+        font-size: 5px;
+        gap: 8px;
+        letter-spacing: 1px
+    }
+
+    .hero-signature b {
+        width: 13px;
+        height: 2px
+    }
+
+    .hero-signature>i {
+        gap: 3px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {}
+
+/* Static reference artwork. Only the neon emission overlay changes opacity. */
+.hero-photo img {
+    object-position: right center;
+    filter: none;
+    opacity: 1
+}
+
+.hero-shade {
+    background: linear-gradient(90deg, #08080825, transparent 55%), linear-gradient(0deg, #08080855, transparent 28%)
+}
+
+.hero::after {
+    display: none
+}
+
+.hero-neon-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+    mix-blend-mode: screen
+}
+
+.hero-neon-overlay use {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round
+}
+
+.neon-bloom {
+    stroke: #ff4500;
+    stroke-width: 17px;
+    filter: url(#hero-neon-blur);
+    opacity: .8
+}
+
+.neon-core {
+    stroke: #ffe0b4;
+    stroke-width: 2px;
+    opacity: .8
+}
+
+.neon-flicker {
+    animation: titan-neon-flicker 8.6s linear infinite;
+    will-change: opacity
+}
+
+.neon-arc {
+    animation-delay: -3.2s;
+    animation-duration: 10.2s
+}
+
+.neon-hubs {
+    animation-delay: -5.3s;
+    animation-duration: 9.4s
+}
+
+@keyframes titan-neon-flicker {
+
+    0%,
+    18%,
+    29%,
+    61%,
+    73%,
+    100% {
+        opacity: .9
+    }
+
+    23%,
+    67% {
+        opacity: .08
+    }
+}
+
+@media(max-width:959px) {
+    .hero-shade {
+        background: linear-gradient(90deg, #080808aa, #08080835 60%, transparent)
+    }
+}
+
+@media(max-width:639px) {
+    .hero {
+        background: #080808
+    }
+
+    .hero-photo {
+        top: auto;
+        bottom: 0;
+        height: 445px;
+        mask-image: linear-gradient(0deg, #000 0%, #000 70%, transparent 100%)
+    }
+
+    .hero-photo img {
+        object-position: right center;
+        filter: none;
+        opacity: 1
+    }
+
+    .hero-shade {
+        background: linear-gradient(0deg, #08080875, transparent 30%)
+    }
+
+    .hero-content {
+        padding-bottom: 395px
+    }
+
+    .hero-bottom {
+        z-index: 3
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .neon-flicker {
+        animation: none;
+        opacity: .65;
+        will-change: auto
+    }
+}

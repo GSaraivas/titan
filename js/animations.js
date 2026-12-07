@@ -36,22 +36,27 @@ export function initAnimations({ reducedMotion }) {
     else el.textContent = target.toLocaleString('pt-BR'); counters.unobserve(el);
   }), { threshold: .6 });
   document.querySelectorAll('[data-count]').forEach(el => counters.observe(el));
-  const words = ['DISCIPLINA.', 'FORÇA.', 'RESISTÊNCIA.', 'EVOLUÇÃO.'];
-  const captions = ['A motivação te faz começar.<br>A disciplina te faz continuar.', 'A força é construída.<br>Um movimento de cada vez.', 'Vá no seu ritmo.<br>Continue encontrando novos caminhos.', 'Não existe uma linha de chegada.<br>Existe a sua próxima versão.'];
+  const words = ['O INÍCIO.', 'DISCIPLINA.', 'FORÇA.', 'RESISTÊNCIA.', 'EVOLUÇÃO.'];
+  const captions = ['Barra livre, sem anilhas.<br>Prepare-se para o primeiro movimento.', 'A motivação te faz começar.<br>A disciplina te faz continuar.', 'A força é construída.<br>Um movimento de cada vez.', 'Vá no seu ritmo.<br>Continue encontrando novos caminhos.', 'Não existe uma linha de chegada.<br>Existe a sua próxima versão.'];
   let current = -1;
   const updateStory = progress => {
-    const index = Math.min(3, Math.floor(progress * 4));
-    if (index !== current) { current = index; document.querySelector('#story-title').textContent = words[index]; document.querySelector('.story-outline').textContent = words[index]; document.querySelector('#story-caption').innerHTML = captions[index]; document.querySelector('#story-index').textContent = `0${index + 1} / 04`; document.querySelectorAll('.story-steps span').forEach((el, i) => el.classList.toggle('current', i === index)); if (gsap && !reducedMotion) gsap.fromTo('#story-title', { opacity: .1, y: 25 }, { opacity: 1, y: 0, duration: .35, overwrite: true }); }
-    window.titanStoryProgress = progress;
     const state = getBarbellState(progress);
+    const index = state.completedPairs;
+    if (index !== current) { current = index; document.querySelector('#story-title').textContent = words[index]; document.querySelector('.story-outline').textContent = words[index]; document.querySelector('#story-caption').innerHTML = captions[index]; document.querySelector('#story-index').textContent = `0${index + 1} / 05`; document.querySelectorAll('.story-steps span').forEach((el, i) => el.classList.toggle('current', i === index)); if (gsap && !reducedMotion) gsap.fromTo('#story-title', { opacity: .1, y: 25 }, { opacity: 1, y: 0, duration: .35, overwrite: true }); }
+    window.titanStoryProgress = progress;
     document.querySelector('#story-weight-value').textContent = state.weight;
+    document.querySelector('#story-total-weight').textContent = state.totalWeight;
     document.querySelector('.story-load-progress>span').style.transform = `scaleX(${state.progress})`;
     document.querySelector('#story-load-meter').setAttribute('aria-valuenow', String(state.weight));
+    document.querySelector('#story-load-meter').setAttribute('aria-valuetext', `${state.weight} quilogramas em anilhas; barra de ${state.barWeight} quilogramas; total ${state.totalWeight} quilogramas, carga ilustrativa`);
   };
   if (gsap && ST && !reducedMotion) {
     const narrative = { progress: 0 };
-    gsap.timeline({ scrollTrigger: { id: 'titan-story', trigger: '.story', start: 'top top', end: () => `+=${innerHeight * (innerWidth > 639 ? 3 : 2.2)}`, pin: '.story-stage', scrub: 1, invalidateOnRefresh: true, anticipatePin: 1 } })
-      .to(narrative, { progress: 1, duration: 1, ease: 'none', onUpdate: () => updateStory(narrative.progress) });
+    gsap.matchMedia().add({ tall: '(min-height:600px)', short: '(max-height:599px)' }, context => {
+      const pinned = context.conditions.tall;
+      gsap.timeline({ scrollTrigger: { id: 'titan-story', trigger: '.story', start: pinned ? 'top top' : 'top 75%', end: pinned ? () => `+=${innerHeight * (innerWidth > 639 ? 3 : 2.2)}` : 'bottom 25%', pin: pinned ? '.story-stage' : false, scrub: 1, invalidateOnRefresh: true, anticipatePin: 1 } })
+        .to(narrative, { progress: 1, duration: 1, ease: 'none', onUpdate: () => updateStory(narrative.progress) });
+    });
   }
   else if (!reducedMotion) { addEventListener('scroll', () => { const r = document.querySelector('.story').getBoundingClientRect(); updateStory(Math.max(0, Math.min(1, (innerHeight - r.top) / (r.height + innerHeight)))); }, { passive: true }); }
   updateStory(reducedMotion ? 1 : 0);

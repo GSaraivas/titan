@@ -5,7 +5,7 @@ import re
 
 root = Path(__file__).resolve().parents[1]
 html = (root / 'index.html').read_text(encoding='utf-8')
-for name in ['styles', 'animations', 'responsive']:
+for name in ['styles', 'animations', 'responsive', 'hero', 'refinements']:
     css = (root / 'css' / f'{name}.css').read_text(encoding='utf-8')
     html = html.replace(f'<link rel="stylesheet" href="css/{name}.css">', f'<style>{css}</style>')
 

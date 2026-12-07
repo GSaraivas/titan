@@ -15,7 +15,7 @@ function renderConfig() {
   $$('.brand>span').forEach(el => { el.firstChild.textContent = brandName; $('small', el).textContent = tagline.join(' '); });
   $$('[data-gym-name]').forEach(el => el.textContent = config.name);
   $('.header .brand').setAttribute('aria-label', `${config.name}, início`);
-  document.title = `${config.name} — Supere seus limites`;
+  document.title = `${config.name} — Treine além do limite`;
   $('#year').textContent = new Date().getFullYear();
   $('#contact-address').textContent = config.address;
   $$('[data-hours]').forEach(el => el.textContent = config.hours.join(' · '));
@@ -91,7 +91,7 @@ function initNavigation() {
       else if (!event.shiftKey && document.activeElement === last) { first.focus(); event.preventDefault(); }
     }
   });
-  matchMedia('(min-width: 960px)').addEventListener('change', event => { if (event.matches) setOpen(false); });
+  matchMedia('(min-width: 1200px)').addEventListener('change', event => { if (event.matches) setOpen(false); });
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => { if (entry.isIntersecting) { $$('a', nav).forEach(link => { const active = link.hash === `#${entry.target.id}`; link.classList.toggle('active', active); if (active) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current'); }); } });
   }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
