@@ -10,10 +10,6 @@ A **TITAN PERFORMANCE** é uma landing page demonstrativa para uma academia prem
 
 O projeto combina uma identidade visual marcante, tipografia esportiva, animações 3D e storytelling através da rolagem da página, transmitindo força, exclusividade, disciplina e alta performance.
 
-## Demonstração
-
-🔗 [Acessar projeto online](https://gsaraivas.github.io/TITAN-PERFORMANCE/)
-
 ## Funcionalidades e diferenciais
 
 - Design premium, esportivo e cinematográfico.
@@ -74,16 +70,6 @@ Este projeto foi desenvolvido como demonstração de soluções digitais persona
 - Personal trainers.
 - Centros de treinamento funcional.
 - Empresas do segmento esportivo.
-
-## Autor
-
-**Gabriel Saraiva — Front-End Developer**
-
-Desenvolvimento de experiências digitais, interfaces modernas, landing pages premium e soluções web personalizadas.
-
-- [GitHub](https://github.com/gsaraivas)
-- [Portfólio](https://gsaraivas.github.io/portifolio/)
-- [LinkedIn](https://www.linkedin.com/in/gabriel-saraiva-da-silva-596814218/)
 
 ## Aviso
 
