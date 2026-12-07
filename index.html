@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description"
+    content="TITAN Performance. Força, disciplina e evolução em uma experiência de treinamento completa. Conheça este projeto demonstrativo premium.">
+  <meta property="og:title" content="TITAN PERFORMANCE — Supere seus limites">
+  <meta property="og:description"
+    content="Um novo nível de treino. Uma nova versão de você. Projeto demonstrativo de academia premium.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:image"
+    content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80">
+  <title>TITAN PERFORMANCE — Supere seus limites</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;450;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script
+    type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+
+<body>
+  <noscript>
+    <style>
+      #preloader {
+        display: none
+      }
+
+      .modality-viewport {
+        overflow-x: auto
+      }
+    </style>
+    <p style="padding:100px 24px 0">Ative JavaScript para explorar a experiência 3D, os planos e o agendamento
+      demonstrativo.</p>
+  </noscript>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="preloader" id="preloader" aria-hidden="true"><span class="loader-brand">TITAN<span>®</span></span>
+    <div class="loader-bottom"><span>CONSTRUINDO SUA MELHOR VERSÃO</span><span id="load-count">0%</span></div>
+    <div class="loader-track"><span id="load-fill"></span></div>
+  </div>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <header class="header" id="header">
+    <a class="brand" href="#inicio" aria-label="Titan Performance, início"><svg viewBox="0 0 40 34" aria-hidden="true">
+        <path d="M2 3h36l-5 8H7zM15 14h10v17H15z" />
+      </svg><span>TITAN<small>PERFORMANCE</small></span></a>
+    <nav id="navigation" aria-label="Navegação principal"><a href="#inicio" class="active">Início</a><a
+        href="#estrutura">Estrutura</a><a href="#modalidades">Modalidades</a><a href="#treinadores">Treinadores</a><a
+        href="#planos">Planos</a><a href="#contato">Contato</a></nav>
+    <button class="button button-small header-cta" data-whatsapp="matricula">Seja Titan <i
+        data-lucide="arrow-up-right"></i></button>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation"
+      aria-label="Abrir menu"><span></span><span></span></button>
+  </header>
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-photo"><img id="hero-image"
+          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=85&fm=webp"
+          alt="Academia com equipamentos de musculação e pesos livres" fetchpriority="high" width="1920" height="1280">
+        <div class="hero-shade"></div>
+      </div>
+      <div class="hero-grid" aria-hidden="true"></div><span class="hero-coordinate">23°33′ S &nbsp; 46°38′ W / SÃO
+        PAULO</span>
+      <div class="hero-content container">
+        <p class="eyebrow"><span class="status-dot"></span> FORÇA É SÓ O COMEÇO.</p>
+        <h1 id="hero-title"><span>SUPERE</span><span>SEUS <em>LIMITES.</em></span></h1>
+        <p class="hero-description">Mais do que uma academia. Um ambiente construído para transformar sua força, sua
+          disciplina e sua melhor versão.</p>
+        <div class="hero-actions"><button class="button magnetic" data-whatsapp="experimental">Agendar aula experimental
+            <i data-lucide="arrow-up-right"></i></button><a class="text-link" href="#estrutura">Conhecer a estrutura <i
+              data-lucide="arrow-down-right"></i></a></div>
+        <div class="hero-proof"><span class="proof-symbol">↗</span>
+          <p>O PRÓXIMO NÍVEL<br><strong>COMEÇA COM VOCÊ.</strong></p>
+        </div>
+      </div>
+      <div class="hero-3d" id="hero-3d" aria-hidden="true"><img src="assets/images/plate.svg" alt=""
+          class="plate-fallback"><canvas id="hero-canvas"></canvas><span class="object-label">TITAN EQUIPMENT / 20
+          KG</span></div>
+      <div class="hero-side" aria-hidden="true">BUILT FOR MORE. &nbsp; EST. 2026</div>
+      <div class="hero-bottom container"><a href="#sobre" class="scroll-hint"><span>↓</span> ROLE PARA
+          EVOLUIR</a><span>01 — 13</span><span class="hero-tag"><span class="status-dot"></span> SUA MELHOR VERSÃO ESTÁ
+          AQUI</span></div>
+    </section>
+    <div class="manifesto-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">DISCIPLINA <span>✳</span> FORÇA <span>✳</span> RESISTÊNCIA <span>✳</span> EVOLUÇÃO
+          <span>✳</span></div>
+        <div class="marquee-group">DISCIPLINA <span>✳</span> FORÇA <span>✳</span> RESISTÊNCIA <span>✳</span> EVOLUÇÃO
+          <span>✳</span></div>
+      </div>
+    </div>
+    <section class="about section container" id="sobre">
+      <div class="about-visual reveal">
+        <div class="image-frame"><img
+            src="https://images.unsplash.com/photo-1534368270820-9de3d8053204?auto=format&fit=crop&w=900&q=80&fm=webp"
+            alt="Atleta em uma sessão de treinamento de força" loading="lazy" width="900" height="1100"
+            class="parallax-image"></div><span class="image-index">01 / MENTALIDADE TITAN</span>
+        <div class="image-stamp">FEITO PARA<br><strong>IR ALÉM.</strong><i data-lucide="move-up-right"></i></div>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow">[01] &nbsp; O SEU NOVO PONTO DE PARTIDA</p>
+        <h2>NÃO É APENAS<br>TREINO.<br><span class="orange">É EVOLUÇÃO.</span></h2>
+        <p>Existe uma versão de você que ainda não conhece a própria força. A TITAN é o lugar onde essa versão ganha
+          espaço.</p>
+        <p>Estrutura de alto padrão, acompanhamento próximo e uma metodologia que respeita o seu ritmo. Do primeiro
+          movimento ao próximo desafio, você nunca treina sozinho.</p><a class="text-link" href="#modalidades">Encontre
+          o seu movimento <i data-lucide="arrow-up-right"></i></a>
+      </div>
+      <div class="stats">
+        <div><strong><span data-count="1200">1.200</span><span class="orange">+</span></strong><span>ALUNOS EM
+            MOVIMENTO</span></div>
+        <div><strong><span data-count="80">80</span><span class="orange">+</span></strong><span>EQUIPAMENTOS
+            PREMIUM</span></div>
+        <div><strong><span data-count="20">20</span><span class="orange">+</span></strong><span>PROFISSIONAIS
+            DEDICADOS</span></div>
+        <div><strong><span data-count="6">6</span></strong><span>FORMAS DE IR ALÉM</span></div><small>Indicadores
+          ilustrativos de uma academia fictícia.</small>
+      </div>
+    </section>
+    <section class="modalities section" id="modalidades">
+      <div class="section-heading container reveal">
+        <div>
+          <p class="eyebrow">[02] &nbsp; ENCONTRE SUA INTENSIDADE</p>
+          <h2>SEU TREINO.<br><span class="outline">SUAS REGRAS.</span></h2>
+        </div>
+        <p>Objetivos diferentes. A mesma vontade de evoluir.<br>Descubra o movimento que combina com você.</p><span
+          class="section-arrow" aria-hidden="true">↗</span>
+      </div>
+      <div class="modality-viewport">
+        <div class="modality-track">
+          <a class="modality-card tilt" href="#planos"><img
+              src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=720&q=80&fm=webp"
+              loading="lazy" alt="Pesos e máquinas de musculação" width="720" height="900"><span class="card-top">01 /
+              STRENGTH <i data-lucide="arrow-up-right"></i></span>
+            <div>
+              <h3>MUSCULAÇÃO</h3>
+              <p>Construa força. Descubra o seu potencial.</p><span class="card-detail">Treino orientado · Todos os
+                níveis</span>
+            </div>
+          </a>
+          <a class="modality-card tilt" href="#planos"><img
+              src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=720&q=80&fm=webp"
+              loading="lazy" alt="Treinamento funcional em estúdio" width="720" height="900"><span class="card-top">02 /
+              MOVEMENT <i data-lucide="arrow-up-right"></i></span>
+            <div>
+              <h3>FUNCIONAL</h3>
+              <p>Um corpo pronto para a vida real.</p><span class="card-detail">Movimento integrado · Dinamismo</span>
+            </div>
+          </a>
+          <a class="modality-card tilt" href="#planos"><img
+              src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=720&q=80&fm=webp"
+              loading="lazy" alt="Atleta em treino de condicionamento" width="720" height="900"><span
+              class="card-top">03 / ENDURANCE <i data-lucide="arrow-up-right"></i></span>
+            <div>
+              <h3>CROSS TRAINING</h3>
+              <p>Cada desafio, uma nova conquista.</p><span class="card-detail">Força + condicionamento · Em
+                grupo</span>
+            </div>
+          </a>
+          <a class="modality-card tilt" href="#planos"><img
+              src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=720&q=80&fm=webp"
+              loading="lazy" alt="Treinamento cardiovascular indoor" width="720" height="900"><span class="card-top">04
+              / ENERGY <i data-lucide="arrow-up-right"></i></span>
+            <div>
+              <h3>SPINNING</h3>
+              <p>Sinta o ritmo. Encontre sua energia.</p><span class="card-detail">Bike indoor · Energia coletiva</span>
+            </div>
+          </a>
+          <a class="modality-card tilt" href="#planos"><img
+              src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=720&q=80&fm=webp"
+              loading="lazy" alt="Profissional acompanhando uma sessão de treinamento" width="720" height="900"><span
+              class="card-top">05 / FOCUS <i data-lucide="arrow-up-right"></i></span>
+            <div>
+              <h3>PERSONALIZADO</h3>
+              <p>Um plano tão único quanto você.</p><span class="card-detail">Acompanhamento individual · Foco</span>
+            </div>
+          </a>
+          <a class="modality-card tilt" href="#planos"><img
+              src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=720&q=80&fm=webp"
+              loading="lazy" alt="Exercícios de mobilidade e alongamento" width="720" height="900"><span
+              class="card-top">06 / BALANCE <i data-lucide="arrow-up-right"></i></span>
+            <div>
+              <h3>MOBILIDADE</h3>
+              <p>Mais liberdade em cada movimento.</p><span class="card-detail">Mobilidade + condicionamento</span>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="modality-bottom container"><span>06 MODALIDADES. INFINITAS POSSIBILIDADES.</span><span>CONTINUE
+          EXPLORANDO <i data-lucide="arrow-right"></i></span></div>
+    </section>
+    <section class="story" id="experiencia" aria-labelledby="story-title">
+      <div class="story-stage">
+        <div class="story-top container">
+          <p class="eyebrow">[03] &nbsp; FORJADO NA CONSTÂNCIA</p><span>THE TITAN MINDSET</span>
+        </div>
+        <div class="story-ring" aria-hidden="true"></div>
+        <div class="story-word">
+          <h2 id="story-title">DISCIPLINA.</h2><span class="story-outline" aria-hidden="true">DISCIPLINA.</span>
+        </div>
+        <div class="story-object"><img class="barbell-fallback" src="assets/images/barbell.svg"
+            alt="Ilustração estática de uma barra Titan com anilhas"><canvas id="story-canvas"
+            aria-label="Barra tridimensional com quatro pares de anilhas adicionados conforme a rolagem"
+            role="img"></canvas><span class="story-static-note">VISUAL ESTÁTICO · CARGA ILUSTRATIVA</span></div>
+        <div class="story-bottom container">
+          <div class="story-description"><span class="orange" id="story-index">01 / 04</span>
+            <p id="story-caption">A motivação te faz começar.<br>A disciplina te faz continuar.</p>
+          </div>
+          <div class="story-load" id="story-load-meter" role="meter" aria-label="Carga ilustrativa na barra"
+            aria-valuemin="20" aria-valuemax="180" aria-valuenow="20"><span class="story-load-label">FORÇA EM
+              EVOLUÇÃO</span><strong><span id="story-weight-value">20</span><small>KG</small></strong><span
+              class="story-load-note">CARGA ILUSTRATIVA</span></div>
+          <div class="story-steps" aria-label="Etapas da mentalidade Titan"><span
+              class="current">DISCIPLINA</span><span>FORÇA</span><span>RESISTÊNCIA</span><span>EVOLUÇÃO</span></div>
+        </div>
+        <div class="story-load-progress" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+    <section class="infrastructure section container" id="estrutura">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">[04] &nbsp; ESPAÇO PARA O EXTRAORDINÁRIO</p>
+          <h2>UM AMBIENTE.<br><span class="orange">OUTRO NÍVEL.</span></h2>
+        </div>
+        <p>Cada detalhe pensado para você se concentrar<br>no que realmente importa: o seu treino.</p>
+      </div>
+      <div class="gallery">
+        <button class="gallery-item gallery-main reveal" data-gallery="Área de musculação"><img
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=80&fm=webp"
+            loading="lazy" alt="Área de musculação com equipamentos modernos" width="1200" height="800"><span><small>01
+              / POTÊNCIA EM CADA DETALHE</small><strong>ÁREA DE MUSCULAÇÃO</strong></span><i
+            data-lucide="expand"></i></button>
+        <button class="gallery-item reveal" data-gallery="Espaço cardiovascular"><img
+            src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=750&q=80&fm=webp"
+            loading="lazy" alt="Ambiente de academia com equipamentos cardiovasculares" width="750"
+            height="800"><span><small>02 / RITMO E RESISTÊNCIA</small><strong>ESPAÇO CARDIO</strong></span><i
+            data-lucide="expand"></i></button>
+        <button class="gallery-item reveal" data-gallery="Área funcional e espaços de treinamento"><img
+            src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80&fm=webp"
+            loading="lazy" alt="Espaço de treinamento funcional e condicionamento" width="900"
+            height="650"><span><small>03 / LIBERDADE PARA EVOLUIR</small><strong>ÁREA FUNCIONAL</strong></span><i
+            data-lucide="expand"></i></button>
+        <button class="gallery-item reveal" data-gallery="Equipamentos modernos"><img
+            src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=900&q=80&fm=webp"
+            loading="lazy" alt="Equipamentos de força em um espaço de treino moderno" width="900"
+            height="650"><span><small>04 / PRECISÃO E TECNOLOGIA</small><strong>EQUIPAMENTOS MODERNOS</strong></span><i
+            data-lucide="expand"></i></button>
+        <button class="gallery-item reveal" data-gallery="Vestiários — conceito de interiores"><img
+            src="assets/images/lockers.svg" loading="lazy"
+            alt="Ilustração arquitetônica original de vestiários em grafite e laranja" width="1000"
+            height="700"><span><small>05 / CONFORTO NA SUA ROTINA</small><strong>VESTIÁRIOS</strong></span><i
+            data-lucide="expand"></i></button>
+        <button class="gallery-item reveal" data-gallery="Espaços de treinamento"><img
+            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80&fm=webp"
+            loading="lazy" alt="Espaço para treinamento acompanhado por um profissional" width="900"
+            height="650"><span><small>06 / FOCO EM VOCÊ</small><strong>ESPAÇOS DE TREINAMENTO</strong></span><i
+            data-lucide="expand"></i></button>
+        <div class="space-details reveal"><span class="mini-mark">T</span>
+          <h3>PREPARADA PARA<br>O SEU MELHOR.</h3>
+          <p>Equipamentos modernos, espaços de treinamento integrados e vestiários planejados para a sua rotina.</p>
+          <span class="note">Ambientes de referência para este projeto demonstrativo.</span>
+        </div>
+      </div>
+    </section>
+    <section class="trainers section" id="treinadores">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">[05] &nbsp; QUEM TE IMPULSIONA</p>
+            <h2>EXPERIÊNCIA QUE<br><span class="outline">MOVE VOCÊ.</span></h2>
+          </div>
+          <p>Gente que vive o treino. E entende o seu caminho.<br>Conheça nosso time conceitual.</p>
+        </div>
+        <div class="trainer-grid">
+          <article class="trainer reveal">
+            <div class="trainer-photo"><img
+                src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=700&q=80&fm=webp"
+                loading="lazy" alt="Imagem ilustrativa de treinador fitness" width="700" height="800"><span>01 /
+                FORÇA</span></div>
+            <div class="trainer-title">
+              <h3>RAFAEL COSTA</h3><i data-lucide="arrow-up-right"></i>
+            </div><span class="orange trainer-specialty">MUSCULAÇÃO & HIPERTROFIA</span>
+            <p>Técnica, constância e um treino construído para o seu momento.</p>
+          </article>
+          <article class="trainer reveal">
+            <div class="trainer-photo"><img
+                src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=700&q=80&fm=webp"
+                loading="lazy" alt="Imagem ilustrativa de treinadora em estúdio" width="700" height="800"><span>02 /
+                MOVIMENTO</span></div>
+            <div class="trainer-title">
+              <h3>CAMILA ANDRADE</h3><i data-lucide="arrow-up-right"></i>
+            </div><span class="orange trainer-specialty">FUNCIONAL & MOBILIDADE</span>
+            <p>Movimento consciente para tornar cada conquista parte da sua rotina.</p>
+          </article>
+          <article class="trainer reveal">
+            <div class="trainer-photo"><img
+                src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=700&q=80&fm=webp"
+                loading="lazy" alt="Imagem ilustrativa de profissional de treinamento de força" width="700"
+                height="800"><span>03 / PERFORMANCE</span></div>
+            <div class="trainer-title">
+              <h3>BRUNO MARTINS</h3><i data-lucide="arrow-up-right"></i>
+            </div><span class="orange trainer-specialty">CROSS TRAINING & CONDICIONAMENTO</span>
+            <p>Intensidade com propósito e acompanhamento em cada desafio.</p>
+          </article>
+        </div>
+        <p class="note trainer-note">Personagens fictícios. Fotografias de referência, sem vínculo com os profissionais
+          apresentados.</p>
+      </div>
+    </section>
+    <section class="plans section container" id="planos">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">[06] &nbsp; INVISTA NO SEU PRÓXIMO NÍVEL</p>
+          <h2>ESCOLHA EVOLUIR.</h2>
+        </div>
+        <p>Um compromisso com você.<br>Encontre o plano para o seu ritmo.</p>
+      </div>
+      <div id="plan-grid" class="plan-grid"></div>
+      <div class="plans-foot">
+        <p class="note">Valores e benefícios ilustrativos. Nenhum pagamento é realizado neste site.</p><button
+          class="text-link" id="compare-open">Comparar todos os benefícios <i data-lucide="plus"></i></button>
+      </div>
+    </section>
+    <section class="testimonials section" aria-labelledby="testimonial-title">
+      <div class="container testimonial-layout">
+        <div>
+          <p class="eyebrow">[07] &nbsp; CONEXÕES QUE INSPIRAM</p>
+          <h2 id="testimonial-title">QUEM TREINA,<br><span class="orange">PERTENCE.</span></h2>
+          <p class="note">Depoimentos fictícios para demonstração.<br>Experiências individuais não garantem resultados.
+          </p>
+        </div>
+        <div class="testimonial-carousel" role="region" aria-roledescription="carrossel"
+          aria-label="Depoimentos ilustrativos" tabindex="0"><span class="quote-mark" aria-hidden="true">“</span>
+          <div id="testimonial-content" aria-live="polite"></div>
+          <div class="carousel-controls"><span id="testimonial-page">01 / 03</span>
+            <div><button id="testimonial-prev" class="icon-button" aria-label="Depoimento anterior"><i
+                  data-lucide="arrow-left"></i></button><button id="testimonial-next" class="icon-button"
+                aria-label="Próximo depoimento"><i data-lucide="arrow-right"></i></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="faq section container" id="duvidas">
+      <div>
+        <p class="eyebrow">[08] &nbsp; SEM DÚVIDAS. SÓ O PRÓXIMO PASSO.</p>
+        <h2>ANTES DE<br><span class="outline">COMEÇAR.</span></h2>
+        <p>A gente te ajuda a dar o primeiro passo.</p><button class="text-link" data-whatsapp="experimental">Converse
+          com a TITAN <i data-lucide="arrow-up-right"></i></button>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Como funciona a aula experimental?<span></span></summary>
+          <p>Na proposta da TITAN, você conhece o espaço e participa de um treino orientado. Use o botão de agendamento
+            para consultar a mensagem de demonstração. Em uma academia real, a disponibilidade deve ser confirmada pela
+            equipe.</p>
+        </details>
+        <details>
+          <summary>Quais são os horários de funcionamento?<span></span></summary>
+          <p data-hours>Segunda a sexta, das 6h às 23h. Sábados, das 8h às 16h. Domingos, das 8h às 13h. Horários
+            ilustrativos.</p>
+        </details>
+        <details>
+          <summary>Qual plano combina comigo?<span></span></summary>
+          <p>O Start contempla a base de musculação; o Pro acrescenta modalidades em grupo; o Elite inclui a proposta de
+            acompanhamento individual. Compare os benefícios acima. Todos os planos são demonstrativos.</p>
+        </details>
+        <details>
+          <summary>Como faço a matrícula?<span></span></summary>
+          <p>Em uma operação real, a equipe informa os documentos, as condições e o contrato pelo WhatsApp configurado.
+            Este projeto não recebe dados cadastrais nem processa matrículas ou pagamentos.</p>
+        </details>
+        <details>
+          <summary>Posso treinar com um personal trainer?<span></span></summary>
+          <p>Sim, o conceito prevê orientação individual e sessões de personal no plano Elite. Quantidade de sessões e
+            horários precisam ser definidos com a equipe antes da contratação.</p>
+        </details>
+        <details>
+          <summary>Nunca treinei. A TITAN é para mim?<span></span></summary>
+          <p>O conceito de atendimento inclui iniciantes, com orientação sobre os equipamentos e progressão adaptada.
+            Uma avaliação profissional deve considerar seu histórico, suas necessidades e seus objetivos.</p>
+        </details>
+        <details>
+          <summary>Como funciona o cancelamento?<span></span></summary>
+          <p>As regras de vigência, aviso prévio e eventuais encargos devem estar claramente previstas no contrato de
+            uma academia real. Não há contrato ou cobrança neste demonstrativo.</p>
+        </details>
+      </div>
+    </section>
+    <section class="final-cta" id="contato"><img
+        src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=85&fm=webp"
+        loading="lazy" alt="Atleta se preparando para mais uma sessão de treino" width="1600" height="1067">
+      <div class="cta-shade"></div>
+      <div class="container reveal">
+        <p class="eyebrow"><span class="status-dot"></span> O PRIMEIRO PASSO É SEU.</p>
+        <h2>SUA EVOLUÇÃO<br>COMEÇA <span>AGORA.</span></h2><button class="button magnetic"
+          data-whatsapp="experimental">Agendar aula experimental <i data-lucide="arrow-up-right"></i></button>
+        <p>Você traz a vontade. Nós construímos o caminho.</p>
+      </div><span class="cta-watermark" aria-hidden="true">TITAN</span>
+    </section>
+  </main>
+  <footer class="footer container">
+    <div class="footer-top">
+      <div><a class="brand" href="#inicio"><svg viewBox="0 0 40 34" aria-hidden="true">
+            <path d="M2 3h36l-5 8H7zM15 14h10v17H15z" />
+          </svg><span>TITAN<small>PERFORMANCE</small></span></a>
+        <p>Mais força. Mais propósito.<br>Mais você.</p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div>
+        <h3>EXPLORE</h3><a href="#sobre">A Titan</a><a href="#modalidades">Modalidades</a><a
+          href="#estrutura">Estrutura</a><a href="#planos">Planos</a>
+      </div>
+      <div>
+        <h3>SEU PRÓXIMO TREINO</h3>
+        <p data-hours></p><span class="note">Horários ilustrativos</span>
+      </div>
+      <div>
+        <h3>ENCONTRE A TITAN</h3>
+        <p id="contact-address"></p><button class="text-link" data-whatsapp="matricula">Fale com a gente <i
+            data-lucide="arrow-up-right"></i></button>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year">2026</span> <span data-gym-name>TITAN
+          PERFORMANCE</span></span><span>PROJETO DEMONSTRATIVO · MARCA FICTÍCIA</span><button
+        id="privacy-open">Privacidade</button><a href="#inicio" aria-label="Voltar ao início">VOLTAR AO TOPO ↑</a></div>
+  </footer>
+  <button class="floating-contact" data-whatsapp="experimental" aria-label="Agendar aula pelo WhatsApp"><i
+      data-lucide="message-circle"></i></button>
+  <dialog aria-labelledby="contact-title" id="contact-dialog" class="dialog"><button class="dialog-close icon-button"
+      aria-label="Fechar janela"><i data-lucide="x"></i></button>
+    <p class="eyebrow">TITAN / DEMONSTRAÇÃO</p>
+    <h2 id="contact-title">SEU PRÓXIMO<br><span class="orange">PASSO.</span></h2>
+    <p id="contact-status">Este site é um projeto demonstrativo. O WhatsApp da academia ainda não foi configurado.</p>
+    <label for="message-preview">Mensagem preparada</label><textarea id="message-preview" rows="4"
+      readonly></textarea><button class="button" id="copy-message">Copiar mensagem <i data-lucide="copy"></i></button>
+    <p class="note" id="copy-status" role="status"></p>
+  </dialog>
+  <dialog aria-labelledby="gallery-caption" id="gallery-dialog" class="dialog gallery-dialog"><button
+      class="dialog-close icon-button" aria-label="Fechar imagem"><i data-lucide="x"></i></button><img
+      id="gallery-image" src="assets/images/dumbbell.svg" alt="">
+    <h3 id="gallery-caption"></h3>
+  </dialog>
+  <dialog aria-labelledby="compare-title" id="compare-dialog" class="dialog compare-dialog"><button
+      class="dialog-close icon-button" aria-label="Fechar comparação"><i data-lucide="x"></i></button>
+    <p class="eyebrow">ENCONTRE O SEU RITMO</p>
+    <h2 id="compare-title">COMPARE OS PLANOS.</h2>
+    <div id="comparison"></div>
+    <p class="note">Condições inteiramente ilustrativas, sem contratação neste site.</p>
+  </dialog>
+  <dialog aria-labelledby="privacy-title" id="privacy-dialog" class="dialog"><button class="dialog-close icon-button"
+      aria-label="Fechar política"><i data-lucide="x"></i></button>
+    <p class="eyebrow">TITAN / PRIVACIDADE</p>
+    <h2 id="privacy-title">SUA PRIVACIDADE.</h2>
+    <p>Este projeto demonstrativo não possui formulário de cadastro, analytics ou cookies próprios. Não armazena
+      mensagens nem dados de visitantes.</p>
+    <p>Fotografias, fontes e bibliotecas podem ser carregadas de Unsplash, Google Fonts e jsDelivr; esses serviços
+      recebem dados técnicos da conexão, como o endereço IP. Ao abrir um WhatsApp configurado ou uma rede social,
+      aplicam-se as políticas do respectivo serviço.</p>
+    <p>Em uma publicação comercial, esta política deve ser adaptada ao responsável, aos fornecedores e ao tratamento de
+      dados efetivamente realizado.</p>
+  </dialog>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

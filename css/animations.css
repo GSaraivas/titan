@@ -1,0 +1,154 @@
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0)
+  }
+
+  to {
+    transform: translate3d(-50%, 0, 0)
+  }
+}
+
+.manifesto-strip>div {
+  animation: marquee 38s linear infinite
+}
+
+.manifesto-strip:hover>div {
+  animation-play-state: paused
+}
+
+@keyframes scroll-nudge {
+
+  0%,
+  100% {
+    transform: translateY(0)
+  }
+
+  50% {
+    transform: translateY(5px)
+  }
+}
+
+.scroll-hint>span {
+  animation: scroll-nudge 2s ease-in-out infinite
+}
+
+@keyframes breathe {
+  50% {
+    opacity: .35;
+    box-shadow: 0 0 4px #ff450020
+  }
+}
+
+.status-dot {
+  animation: breathe 3s ease-in-out infinite
+}
+
+@keyframes details-in {
+  from {
+    opacity: 0;
+    transform: translateY(-6px)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0)
+  }
+}
+
+details[open] p {
+  animation: details-in .3s ease-out
+}
+
+.testimonial-content-enter {
+  animation: details-in .4s ease-out
+}
+
+.image-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid #ffffff15;
+  pointer-events: none
+}
+
+.modality-card::before {
+  content: '';
+  position: absolute;
+  inset: -50%;
+  background: linear-gradient(110deg, transparent 35%, #ffffff0c 48%, transparent 62%);
+  transform: translateX(-70%);
+  transition: transform .8s;
+  pointer-events: none
+}
+
+.modality-card:hover::before {
+  transform: translateX(70%)
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important
+  }
+
+  .cursor {
+    display: none
+  }
+
+  .preloader {
+    transition: none
+  }
+
+  .parallax-image {
+    transform: none !important
+  }
+
+  .modality-track {
+    transform: none !important
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important
+  }
+
+  .story-stage {
+    min-height: 700px
+  }
+
+  .reading-progress {
+    transition: none
+  }
+}
+
+.glass-reveal {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: #ffffff08;
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid #ffffff35
+}
+
+.native-scroller {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: #ff4500 #222
+}
+
+.native-scroller .modality-track {
+  transform: none !important
+}
+
+.native-scroller .modality-card {
+  scroll-snap-align: center
+}
