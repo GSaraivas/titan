@@ -34,14 +34,6 @@ O projeto combina uma identidade visual marcante, tipografia esportiva, animaç�
 - **ScrollTrigger** — Animações sincronizadas com a rolagem.
 - **Google Fonts** — Tipografia personalizada.
 
-## Conceito visual
-
-A direção artística foi desenvolvida com inspiração em experiências digitais de alto impacto, Creative Development e projetos apresentados no Awwwards.
-
-Cada elemento visual busca representar a evolução física e mental, utilizando profundidade, movimento, contraste, iluminação e composição cinematográfica.
-
-A experiência de navegação transforma o movimento de rolagem em uma narrativa visual de força e progressão.
-
 ## Responsividade
 
 O projeto foi planejado para diferentes dispositivos:
